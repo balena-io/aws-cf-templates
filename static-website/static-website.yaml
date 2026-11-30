@@ -275,10 +275,10 @@ Resources:
         ViewerCertificate: !If
         - HasIamCertificateId # Check if IamCertificateId is chosen
         - IamCertificateId: !Ref ExistingCertificate
-          MinimumProtocolVersion: 'TLSv1.2_2019'
+          MinimumProtocolVersion: 'TLSv1.2_2025'
           SslSupportMethod: 'sni-only'
         - AcmCertificateArn: !If [HasAcmCertificateArn, !Ref ExistingCertificate, !Ref Certificate]
-          MinimumProtocolVersion: 'TLSv1.2_2019'
+          MinimumProtocolVersion: 'TLSv1.2_2025'
           SslSupportMethod: 'sni-only'
         WebACLId: !If
         - HasWAF
