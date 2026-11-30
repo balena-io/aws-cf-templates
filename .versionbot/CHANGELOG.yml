@@ -1,4 +1,14 @@
 - commits:
+    - subject: "patch: Update AllowedValues for PostgreSQL EngineVersion"
+      hash: a68f9b0d8150e0dfadd41e411cc261bd80498eb7
+      body: ""
+      footer: {}
+      author: Anton B.
+      nested: []
+  version: 0.2.8
+  title: ""
+  date: 2026-11-30T20:34:34.714Z
+- commits:
     - subject: "feat: Add new template ec2/al2023-mutable-public (#760)"
       hash: 86f4d800001f25af7a765c8ab7edfcddc67e29c6
       body: ""
